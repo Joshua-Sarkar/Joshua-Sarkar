@@ -1,4 +1,4 @@
-name: Generate animated profile artwork
+name: Generate profile artwork and contribution calendar
 
 on:
   workflow_dispatch:
@@ -8,6 +8,8 @@ on:
       - "assets/generate_profile_art.py"
       - "assets/generate_contribution_graph.py"
       - ".github/workflows/profile-art.yml"
+  schedule:
+    - cron: "17 0 * * *"
 
 permissions:
   contents: write
@@ -35,7 +37,9 @@ jobs:
       - name: Generate looping profile and project GIF assets
         run: python assets/generate_profile_art.py
 
-      - name: Generate GitHub contribution calendar from GitHub's public profile data
+      - name: Generate GitHub contribution calendar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python assets/generate_contribution_graph.py --username Joshua-Sarkar --output assets/generated/contributions.gif
 
       - name: Publish GIFs to the media branch
