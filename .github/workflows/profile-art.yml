@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - "assets/generate_profile_art.py"
+      - "assets/generate_contribution_graph.py"
       - ".github/workflows/profile-art.yml"
 
 permissions:
@@ -31,8 +32,11 @@ jobs:
           python -m pip install Pillow
           fc-cache -f
 
-      - name: Generate looping GIF assets
+      - name: Generate looping profile and project GIF assets
         run: python assets/generate_profile_art.py
+
+      - name: Generate GitHub contribution calendar from GitHub's public profile data
+        run: python assets/generate_contribution_graph.py --username Joshua-Sarkar --output assets/generated/contributions.gif
 
       - name: Publish GIFs to the media branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
