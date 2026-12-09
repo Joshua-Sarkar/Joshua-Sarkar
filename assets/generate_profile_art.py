@@ -417,6 +417,13 @@ REPOSITORIES = [
         "accent": (244, 143, 75), "secondary": (87, 204, 221),
         "note": "Private client deployment variant",
     },
+    {
+        "slug": "saloni-agro", "title": "SOLANi AGRO",
+        "subtitle": "MODERN BOTANICAL PANTRY  ·  MUSHROOM FARM  ·  WORDPRESS + WOOCOMMERCE",
+        "steps": ["MUSTARD STRAW", "MUSHROOM FARM", "PICKLE + DRYING", "SHOP + JOURNAL", "WOO CHECKOUT"],
+        "accent": (184, 196, 109), "secondary": (50, 99, 95),
+        "note": "Custom Block Theme  ·  GSAP  ·  Vanta.js",
+    },
 ]
 
 
