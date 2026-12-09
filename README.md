@@ -27,6 +27,17 @@ A selection of systems, experiments and client deployments. Each card links to t
 
 <table border="1" cellpadding="14" cellspacing="0" width="100%">
   <tr>
+    <td colspan="2" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/saloni-agro/hero.gif" width="100%" alt="SOLANi Agro custom botanical WordPress and WooCommerce project banner"/></p>
+      <h3>🌿 <a href="https://github.com/Joshua-Sarkar/Saloni-Agro">SOLANi AGRO — Modern Botanical Pantry</a> <sup>NEW</sup></h3>
+      <p>A custom WordPress Block Theme and Wix-to-WooCommerce migration project for a mushroom and pantry brand. It brings together a Mineral Conservatory design system, layered liquid glass, Vanta.js HALO/TRUNK/TOPOLOGY scenes, GSAP scroll choreography, a Three.js mushroom-cultivation diorama, bilingual English/Hindi routing, custom shop/product layouts, AJAX search and contact enquiries, and legacy Wix SEO redirects. The repository also preserves the source-site page, product, media and migration archive.</p>
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/saloni-agro/flow.gif" width="96%" alt="SOLANi Agro farm-to-pantry product and storefront workflow"/></p>
+      <p><img src="https://img.shields.io/badge/WORDPRESS-21759B?style=flat-square&logo=wordpress&logoColor=white"/> <img src="https://img.shields.io/badge/WOOCOMMERCE-96588A?style=flat-square&logo=woocommerce&logoColor=white"/> <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square"/> <img src="https://img.shields.io/badge/THREE.JS-111827?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/Saloni-Agro#readme">Explore the theme, architecture, product archive & deployment guide →</a></p>
+      <p><sub>Scope note: theme and migration groundwork are tracked here; WordPress core, WooCommerce plugin source, database dumps and deployment ZIPs are intentionally excluded. Production cutover remains subject to client data approvals and staging QA.</sub></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/sentinel-cam-enterprise/hero.gif" width="100%" alt="Sentinel-Cam animated project banner"/></p>
       <h3>🛡️ <a href="https://github.com/Joshua-Sarkar/Sentinel-Cam-Enterprise">Sentinel-Cam Enterprise</a></h3>
