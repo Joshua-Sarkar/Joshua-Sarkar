@@ -10,17 +10,13 @@ the profile repository's media branch once per day.
 from __future__ import annotations
 
 import argparse
-import calendar
 import datetime as dt
-import html
-from html.parser import HTMLParser
-import re
-import urllib.parse
+import json
+import os
 import urllib.request
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-
 USERNAME = "Joshua-Sarkar"
 WIDTH, HEIGHT = 1400, 310
 BG = (11, 14, 23)
@@ -52,69 +48,83 @@ def get_font(size: int, bold: bool = False):
     return ImageFont.load_default()
 
 
-class CalendarParser(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.days: dict[dt.date, int] = {}
-        self.text_parts: list[str] = []
-
-    def handle_starttag(self, tag, attrs):
-        if tag.lower() not in {"rect", "td"}:
-            return
-        values = dict(attrs)
-        raw_date = values.get("data-date")
-        raw_level = values.get("data-level")
-        if raw_date:
-            try:
-                day = dt.date.fromisoformat(raw_date)
-                level = max(0, min(4, int(raw_level or "0")))
-                self.days[day] = level
-            except (ValueError, TypeError):
-                pass
-
-    def handle_data(self, data):
-        clean = " ".join(data.split())
-        if clean:
-            self.text_parts.append(clean)
-
-
 def fetch_calendar(username: str):
+    """Fetch the real public contribution calendar through GitHub GraphQL."""
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GH_TOKEN/GITHUB_TOKEN is missing from the workflow environment.")
+
     today = dt.date.today()
     start = today - dt.timedelta(days=365)
-    query = urllib.parse.urlencode({
-        "from": start.isoformat(),
-        "to": today.isoformat(),
-    })
-    url = f"https://github.com/users/{username}/contributions?{query}"
-    request = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "JoshuaSarkar-README-ContributionCalendar/1.0",
-            "Accept": "text/html",
+    query = """
+    query($login: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $login) {
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar {
+            totalContributions
+            weeks {
+              contributionDays {
+                date
+                contributionLevel
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    payload = {
+        "query": query,
+        "variables": {
+            "login": username,
+            "from": f"{start.isoformat()}T00:00:00Z",
+            "to": f"{today.isoformat()}T23:59:59Z",
         },
+    }
+    request = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps(payload).encode("utf-8"),
+        headers={
+            "Authorization": f"bearer {token}",
+            "Content-Type": "application/json",
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "JoshuaSarkar-README-ContributionCalendar/1.0",
+        },
+        method="POST",
     )
     with urllib.request.urlopen(request, timeout=30) as response:
-        body = response.read().decode("utf-8", errors="replace")
-    parser = CalendarParser()
-    parser.feed(body)
-    if not parser.days:
+        result = json.loads(response.read().decode("utf-8"))
+
+    if result.get("errors"):
+        messages = "; ".join(error.get("message", "GraphQL error") for error in result["errors"])
+        raise RuntimeError(f"GitHub GraphQL could not read the contribution calendar: {messages}")
+
+    user = result.get("data", {}).get("user")
+    if not user:
+        raise RuntimeError(f"GitHub user '{username}' was not returned by GraphQL.")
+
+    calendar_data = user["contributionsCollection"]["contributionCalendar"]
+    level_map = {
+        "NONE": 0,
+        "FIRST_QUARTILE": 1,
+        "SECOND_QUARTILE": 2,
+        "THIRD_QUARTILE": 3,
+        "FOURTH_QUARTILE": 4,
+    }
+    days = {}
+    for week in calendar_data["weeks"]:
+        for item in week["contributionDays"]:
+            days[dt.date.fromisoformat(item["date"])] = level_map.get(item["contributionLevel"], 0)
+
+    if len(days) < 350:
         raise RuntimeError(
-            "GitHub's contribution fragment returned no calendar days. "
-            "The source markup may have changed; no placeholder graph was generated."
+            f"GitHub returned only {len(days)} contribution days; expected a full year."
         )
-    if len(parser.days) < 300:
-        raise RuntimeError(
-            f"Expected roughly one year of GitHub calendar data; received {len(parser.days)} days."
-        )
-    total = None
-    visible_text = html.unescape(" ".join(parser.text_parts))
-    match = re.search(r"([\d,]+)\s+contributions?\s+in the last year", visible_text, re.I)
-    if match:
-        total = match.group(1)
-    return parser.days, total
+
+    return days, f'{calendar_data["totalContributions"]:,}'
 
 
-def render(days: dict[dt.date, int], total: str | None, frame: int, output_path: Path):
+def render(days: dict[dt.date, int], total: str | None, frame: int):
     today = dt.date.today()
     first = min(days)
     last = max(days)
@@ -219,7 +229,7 @@ def main():
 
     days, total = fetch_calendar(args.username)
     frames = [
-        render(days, total, frame, Path(args.output))
+        render(days, total, frame)
         for frame in range(12)
     ]
     palette = [frame.convert("P", palette=Image.Palette.ADAPTIVE, colors=192)
