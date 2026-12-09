@@ -73,6 +73,8 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/NEXT.JS-111827?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/POSTGRESQL-2563EB?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/PRISMA-0F766E?style=flat-square&logo=prisma&logoColor=white"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/wacrm-fusion#readme">Explore CRM modules & architecture →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/scout-lead-intelligence/hero.gif" width="100%" alt="Scout animated project banner"/></p>
       <h3>🧭 <a href="https://github.com/Joshua-Sarkar/scout-lead-intelligence">Scout — Lead Intelligence</a> <sup>PRIVATE</sup></h3>
@@ -80,8 +82,6 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/PYTHON-2563EB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/OPENSTREETMAP-15803D?style=flat-square"/> <img src="https://img.shields.io/badge/GOOGLE_API-DB4437?style=flat-square"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/scout-lead-intelligence#readme">Explore discovery, qualification & safeguards →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/ehr-deidentification-blockchain/hero.gif" width="100%" alt="EHR de-identification animated project banner"/></p>
       <h3>🩺 <a href="https://github.com/Joshua-Sarkar/EHR-Deidentification-Blockchain">EHR De-identification & Provenance</a></h3>
@@ -89,6 +89,8 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/FLASK-475569?style=flat-square"/> <img src="https://img.shields.io/badge/SPACY-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/WEB3-0F766E?style=flat-square"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/EHR-Deidentification-Blockchain#readme">Explore redaction & blockchain audit →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/blood-circulation-simulation/hero.gif" width="100%" alt="Blood Circulation simulation animated project banner"/></p>
       <h3>🫀 <a href="https://github.com/Joshua-Sarkar/Blood-Circulation-and-Blockages-Simulation">Blood Circulation & Blockages</a></h3>
@@ -96,8 +98,6 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/C-64748B?style=flat-square&logo=c&logoColor=white"/> <img src="https://img.shields.io/badge/GRAPHS_%2B_QUEUES-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/LIBMICROHTTPD-0F766E?style=flat-square"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/Blood-Circulation-and-Blockages-Simulation#readme">Explore the graph, queue & simulation →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/aerodaa-airline-pricing/hero.gif" width="100%" alt="AeroDAA animated project banner"/></p>
       <h3>✈️ <a href="https://github.com/Joshua-Sarkar/Airline-Price-Based-Ticket-System">AeroDAA — Airline Pricing</a></h3>
@@ -105,6 +105,8 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/C%2B%2B-2563EB?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/QUICK_SORT-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/MEMOISATION-0F766E?style=flat-square"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/Airline-Price-Based-Ticket-System#readme">Explore pricing algorithms & booking →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/ams-golden-frozen-master/hero.gif" width="100%" alt="AMS Golden Frozen Master animated banner"/></p>
       <h3>🏛️ <a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Golden-Frozen-Master">AMS — Golden Frozen Master</a> <sup>PRIVATE</sup></h3>
@@ -112,8 +114,6 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/LARAVEL-DC6B37?style=flat-square&logo=laravel&logoColor=white"/> <img src="https://img.shields.io/badge/RELEASE_BASELINE-7C3AED?style=flat-square"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Golden-Frozen-Master#readme">Explore the frozen baseline →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/future-corridor-ams/hero.gif" width="100%" alt="Future Corridor animated project banner"/></p>
       <h3>💎 <a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Client-02-Future-Corridor-">Future Corridor — AMS</a> <sup>PRIVATE</sup></h3>
@@ -121,6 +121,8 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/LARAVEL-DC6B37?style=flat-square&logo=laravel&logoColor=white"/> <img src="https://img.shields.io/badge/LIQUID_GLASS-6366F1?style=flat-square"/> <img src="https://img.shields.io/badge/CLIENT_EDITION-0F766E?style=flat-square"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Client-02-Future-Corridor-#readme">Explore the client design system →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/dwheelz-ams/hero.gif" width="100%" alt="Dwheelz animated project banner"/></p>
       <h3>⚙️ <a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Client-03-Dwheelz">Dwheelz — AMS</a> <sup>PRIVATE</sup></h3>
