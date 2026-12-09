@@ -23,44 +23,108 @@ I also write horror and call my approach **Sarkarian Horror**: Kafka-style burea
 
 ## **PROJECTS & EXPERIMENTS** 🧩
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/projects-glass.gif" width="100%" alt="Animated glass project cards" />
-</p>
+A selection of systems, experiments and client deployments. Each card links to the repository's own documentation for its architecture, setup and implementation details.
 
-### 🛡️ [Sentinel-Cam Enterprise](https://github.com/Joshua-Sarkar/Sentinel-Cam-Enterprise)
-An AI-assisted CCTV monitoring dashboard built with Django, OpenCV and Ultralytics YOLO. It can process video feeds, run object detection, segmentation and pose tasks, filter detections by a human-readable target name, log security events and send email alerts through a background thread. The repository also contains a separate PyTorch CNN training experiment and UCSD anomaly-detection frames. The main monitoring path uses YOLO; the older CNN experiment is not the live inference engine.
+<table border="1" cellpadding="14" cellspacing="0" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/sentinel-cam-enterprise/hero.gif" width="100%" alt="Sentinel-Cam animated project banner"/></p>
+      <h3>🛡️ <a href="https://github.com/Joshua-Sarkar/Sentinel-Cam-Enterprise">Sentinel-Cam Enterprise</a></h3>
+      <p>An AI-assisted CCTV monitoring system built with Django, OpenCV and YOLO. It processes video, runs object detection, segmentation and pose analysis, filters targets, records security events and sends asynchronous alerts. The custom PyTorch CNN is retained as a separate training experiment; YOLO powers the main monitoring path.</p>
+      <p><img src="https://img.shields.io/badge/DJANGO-0C4A6E?style=flat-square&logo=django&logoColor=white"/> <img src="https://img.shields.io/badge/OPENCV-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/YOLO-DC2626?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/Sentinel-Cam-Enterprise#readme">Explore the build, pipeline & setup →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/ams-v1/hero.gif" width="100%" alt="AMS-V1 animated project banner"/></p>
+      <h3>📋 <a href="https://github.com/Joshua-Sarkar/Attendance-Management-System">AMS-V1 — Workforce Ledger</a> <sup>PRIVATE</sup></h3>
+      <p>My live workforce platform for VentureQuest, used by roughly 50 employees. It handles employee records, manager hierarchy, role-based access, attendance, leave approvals, a transactional leave ledger, employee dossiers, payroll cycles, corrections, disputes, audit trails and multi-sheet exports. This is a real operational system, not a demo dashboard.</p>
+      <p><img src="https://img.shields.io/badge/LARAVEL_12-DC6B37?style=flat-square&logo=laravel&logoColor=white"/> <img src="https://img.shields.io/badge/MYSQL-2563EB?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/PRODUCTION-15803D?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/Attendance-Management-System#readme">Explore the workforce & payroll engine →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/plantdoc/hero.gif" width="100%" alt="PlantDoc animated project banner"/></p>
+      <h3>🌱 <a href="https://github.com/Joshua-Sarkar/Smart-Agriculture-Plantdoc">PlantDoc — Smart Agriculture</a></h3>
+      <p>A plant-disease analysis application using a 38-class PlantVillage label set. It combines TensorFlow Lite image inference, a separate Grad-CAM heatmap model and simulated ESP32-style humidity, temperature and soil-moisture readings to add environmental context to predictions. React presents the results and explanations.</p>
+      <p><img src="https://img.shields.io/badge/TENSORFLOW_LITE-FF8F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/FASTAPI-059669?style=flat-square"/> <img src="https://img.shields.io/badge/REACT-0891B2?style=flat-square&logo=react&logoColor=white"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/Smart-Agriculture-Plantdoc#readme">Explore inference, Grad-CAM & setup →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/pharmalock/hero.gif" width="100%" alt="PharmaLock animated project banner"/></p>
+      <h3>💊 <a href="https://github.com/Joshua-Sarkar/PharmaLock-Pharmacy-Drug-Inventory-Engine">PharmaLock</a></h3>
+      <p>An interactive pharmacy-inventory systems lab. A Flask dashboard exposes transactions, an LRU buffer pool, strict two-phase locks, wait-for-graph deadlock detection, write-ahead logging, crash simulation and recovery. It makes operating-system and database concepts observable instead of leaving them as textbook diagrams.</p>
+      <p><img src="https://img.shields.io/badge/PYTHON-2563EB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FLASK-475569?style=flat-square&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/OS_%2B_DBMS-7C3AED?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/PharmaLock-Pharmacy-Drug-Inventory-Engine#readme">Explore transactions, locks & recovery →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/wacrm-fusion/hero.gif" width="100%" alt="wacrm-fusion animated project banner"/></p>
+      <h3>💬 <a href="https://github.com/Joshua-Sarkar/wacrm-fusion">wacrm-fusion — WhatsApp CRM</a></h3>
+      <p>A self-hostable CRM with a shared WhatsApp inbox, contact management, deal pipelines, broadcasts, message templates, visual conversation flows, no-code automations and team roles. Built on Next.js, PostgreSQL and Prisma, with optional LiveKit voice integration. The README distinguishes shipped API endpoints from roadmap items.</p>
+      <p><img src="https://img.shields.io/badge/NEXT.JS-111827?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/POSTGRESQL-2563EB?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/PRISMA-0F766E?style=flat-square&logo=prisma&logoColor=white"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/wacrm-fusion#readme">Explore CRM modules & architecture →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/scout-lead-intelligence/hero.gif" width="100%" alt="Scout animated project banner"/></p>
+      <h3>🧭 <a href="https://github.com/Joshua-Sarkar/scout-lead-intelligence">Scout — Lead Intelligence</a> <sup>PRIVATE</sup></h3>
+      <p>A client-aware lead-research pipeline. It discovers businesses through OpenStreetMap, applies geographic boundary filtering, classifies facilities, flags possible duplicates for review, inspects public websites safely and prepares evidence-based lead assessments. It syncs records to Google Sheets and creates Gmail drafts; it does not send emails automatically.</p>
+      <p><img src="https://img.shields.io/badge/PYTHON-2563EB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/OPENSTREETMAP-15803D?style=flat-square"/> <img src="https://img.shields.io/badge/GOOGLE_API-DB4437?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/scout-lead-intelligence#readme">Explore discovery, qualification & safeguards →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/ehr-deidentification-blockchain/hero.gif" width="100%" alt="EHR de-identification animated project banner"/></p>
+      <h3>🩺 <a href="https://github.com/Joshua-Sarkar/EHR-Deidentification-Blockchain">EHR De-identification & Provenance</a></h3>
+      <p>A Flask academic prototype that uses spaCy named-entity recognition to replace selected identifiers, computes SHA-256 fingerprints before and after transformation, and records audit metadata on a Ganache-hosted smart contract. It demonstrates privacy and provenance concepts; it is not a production healthcare system.</p>
+      <p><img src="https://img.shields.io/badge/FLASK-475569?style=flat-square"/> <img src="https://img.shields.io/badge/SPACY-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/WEB3-0F766E?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/EHR-Deidentification-Blockchain#readme">Explore redaction & blockchain audit →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/blood-circulation-simulation/hero.gif" width="100%" alt="Blood Circulation simulation animated project banner"/></p>
+      <h3>🫀 <a href="https://github.com/Joshua-Sarkar/Blood-Circulation-and-Blockages-Simulation">Blood Circulation & Blockages</a></h3>
+      <p>A C data-structure simulation of a vascular graph. Each vessel node stores a queue of simulated blood cells; ticks move cells through connected nodes subject to capacity, while temporary blockages stop movement. A lightweight HTTP API connects the simulation to a browser visualiser. It is not a physiological or medical model.</p>
+      <p><img src="https://img.shields.io/badge/C-64748B?style=flat-square&logo=c&logoColor=white"/> <img src="https://img.shields.io/badge/GRAPHS_%2B_QUEUES-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/LIBMICROHTTPD-0F766E?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/Blood-Circulation-and-Blockages-Simulation#readme">Explore the graph, queue & simulation →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/aerodaa-airline-pricing/hero.gif" width="100%" alt="AeroDAA animated project banner"/></p>
+      <h3>✈️ <a href="https://github.com/Joshua-Sarkar/Airline-Price-Based-Ticket-System">AeroDAA — Airline Pricing</a></h3>
+      <p>A C++ airline booking and dynamic-pricing coursework project. Flight search uses linear search, fare adjustments use a greedy rule, results are ordered with Quick Sort, and memoisation caches repeated calculations. A browser dashboard demonstrates the algorithm-focused workflow.</p>
+      <p><img src="https://img.shields.io/badge/C%2B%2B-2563EB?style=flat-square&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/QUICK_SORT-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/MEMOISATION-0F766E?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/Airline-Price-Based-Ticket-System#readme">Explore pricing algorithms & booking →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/ams-golden-frozen-master/hero.gif" width="100%" alt="AMS Golden Frozen Master animated banner"/></p>
+      <h3>🏛️ <a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Golden-Frozen-Master">AMS — Golden Frozen Master</a> <sup>PRIVATE</sup></h3>
+      <p>A preserved release baseline of the Workforce Ledger. It provides a stable reference point for comparing later development and client-specific deployments, rather than being a separate product.</p>
+      <p><img src="https://img.shields.io/badge/LARAVEL-DC6B37?style=flat-square&logo=laravel&logoColor=white"/> <img src="https://img.shields.io/badge/RELEASE_BASELINE-7C3AED?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Golden-Frozen-Master#readme">Explore the frozen baseline →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/future-corridor-ams/hero.gif" width="100%" alt="Future Corridor animated project banner"/></p>
+      <h3>💎 <a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Client-02-Future-Corridor-">Future Corridor — AMS</a> <sup>PRIVATE</sup></h3>
+      <p>A client-specific AMS edition guided by its own liquid-glass design constitution: soft blue/lavender surfaces, royal indigo accents, clear operational hierarchy and a calmer interface for dense workforce workflows.</p>
+      <p><img src="https://img.shields.io/badge/LARAVEL-DC6B37?style=flat-square&logo=laravel&logoColor=white"/> <img src="https://img.shields.io/badge/LIQUID_GLASS-6366F1?style=flat-square"/> <img src="https://img.shields.io/badge/CLIENT_EDITION-0F766E?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Client-02-Future-Corridor-#readme">Explore the client design system →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/dwheelz-ams/hero.gif" width="100%" alt="Dwheelz animated project banner"/></p>
+      <h3>⚙️ <a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Client-03-Dwheelz">Dwheelz — AMS</a> <sup>PRIVATE</sup></h3>
+      <p>A separate client-branded Workforce Ledger deployment. It retains the shared AMS attendance, leave, employee and payroll foundation while keeping client-specific assets, environment and deployment isolated.</p>
+      <p><img src="https://img.shields.io/badge/LARAVEL-DC6B37?style=flat-square&logo=laravel&logoColor=white"/> <img src="https://img.shields.io/badge/CLIENT_DEPLOYMENT-0F766E?style=flat-square"/></p>
+      <p><a href="https://github.com/Joshua-Sarkar/Attendance-Management-System-Client-03-Dwheelz#readme">Explore the Dwheelz edition →</a></p>
+    </td>
+  </tr>
+</table>
 
-### 📋 [AMS-V1 — Workforce Ledger](https://github.com/Joshua-Sarkar/Attendance-Management-System) · <sub>Private</sub>
-My live workforce platform for VentureQuest, used by roughly 50 employees. It combines employee and department records, manager hierarchy, role-based access, clock-in/out, late-arrival rules, leave requests and approvals, a double-entry leave ledger, audit trails, bulk attendance overrides, employee dossiers and payroll workflows. It also includes Zimyo spreadsheet imports, encrypted sensitive profile fields, payslip/record management, payroll disputes and exports. Built with Laravel 12, PHP, MySQL, Blade, Tailwind and Pest.
-
-### 🌱 [PlantDoc — Smart Agriculture](https://github.com/Joshua-Sarkar/Smart-Agriculture-Plantdoc)
-A plant-disease analysis project built around the 38-class PlantVillage label set. The backend uses TensorFlow Lite for image inference, a separate Keras model for Grad-CAM heatmaps, and simulated ESP32-style humidity, temperature and soil-moisture readings. A Bayesian-style environmental weighting layer adds context to the visual prediction. The React frontend exposes the result, top predictions, sensor readings and model explanations.
-
-### 💊 [PharmaLock](https://github.com/Joshua-Sarkar/PharmaLock-Pharmacy-Drug-Inventory-Engine)
-A pharmacy inventory simulator that doubles as an interactive operating-systems and database-systems lab. It ties together a disk manager, an LRU buffer pool, transaction processing, write-ahead logging, strict two-phase locks, wait-for-graph deadlock detection, crash simulation and recovery. The Flask dashboard exposes stock operations and live lock/cache/log state so you can watch concurrency problems happen rather than just read about them.
-
-### 💬 [wacrm-fusion — WhatsApp CRM](https://github.com/Joshua-Sarkar/wacrm-fusion)
-A self-hostable CRM built with Next.js, React, TypeScript, PostgreSQL, Prisma and the WhatsApp Business Cloud API. Its modules include a shared team inbox, contacts and custom fields, tags, deals and sales pipelines, broadcasts, message templates, no-code automations, visual conversation flows, team roles, a scoped API-key foundation and optional LiveKit voice-call integration. The public API is still being rolled out endpoint by endpoint; check its API documentation for the endpoints currently available.
-
-### 🧭 [Scout — Lead Intelligence](https://github.com/Joshua-Sarkar/scout-lead-intelligence) · <sub>Private</sub>
-A client-aware lead research pipeline. It discovers businesses from OpenStreetMap, resolves city boundaries and filters results against the returned polygon, classifies facilities, flags possible duplicates for human review, inspects public website content with URL and redirect safeguards, and uses an LLM to prepare evidence-based lead assessments. It can sync structured records to Google Sheets and create Gmail drafts for qualified leads; it does **not** send emails automatically.
-
-### 🩺 [EHR De-identification & Blockchain Provenance](https://github.com/Joshua-Sarkar/EHR-Deidentification-Blockchain)
-A Flask prototype that uses spaCy named-entity recognition to replace selected medical-text entities, computes SHA-256 fingerprints before and after transformation, and records the hashes and action metadata in a Ganache-hosted smart contract. It includes a basic browser login/de-identification flow and a separate integrity-verification script. This is an academic prototype, not a production medical-data system; its current authentication and secret configuration need hardening before any real data is used.
-
-### 🫀 [Blood Circulation & Blockages Simulation](https://github.com/Joshua-Sarkar/Blood-Circulation-and-Blockages-Simulation)
-A small C simulation of a vascular network represented as a graph. Each node holds a queue of simulated blood cells; each tick moves cells into neighbouring vessels subject to capacity, while a blockage timer can temporarily stop movement. A lightweight libmicrohttpd server exposes state, tick and blockage endpoints to a JavaScript visualiser. It is a data-structure simulation, not a medical or physiological model.
-
-### ✈️ [AeroDAA — Airline Pricing & Ticket System](https://github.com/Joshua-Sarkar/Airline-Price-Based-Ticket-System)
-A C++ airline reservation and dynamic-pricing coursework project with a web dashboard. It combines linear search for route/date matches, greedy fare adjustments based on seat occupancy and departure date, Quick Sort for price ordering, and memoisation for repeated fare calculations. Flight and booking data are stored in CSV files, while the UI demonstrates the algorithms as they run.
-
-### **AMS client and release variants**
-Alongside the main AMS repository, I maintain separate private snapshots/deployments:
-- [Golden Frozen Master](https://github.com/Joshua-Sarkar/Attendance-Management-System-Golden-Frozen-Master) — preserved master snapshot.
-- [Future Corridor](https://github.com/Joshua-Sarkar/Attendance-Management-System-Client-02-Future-Corridor-) — client-specific edition with its own liquid-glass design constitution.
-- [Dwheelz](https://github.com/Joshua-Sarkar/Attendance-Management-System-Client-03-Dwheelz) — a separate client deployment variant.
-
-[Browse every repository →](https://github.com/Joshua-Sarkar?tab=repositories)
+<p align="center"><a href="https://github.com/Joshua-Sarkar?tab=repositories"><strong>Browse all repositories →</strong></a></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/divider.gif" width="100%" alt="Animated topographic glass divider" />
@@ -86,15 +150,15 @@ AM, from Harlan Ellison's *I Have No Mouth & I Must Scream*, is the opposite nig
 
 ---
 
-## **WHAT THE COMMITS HAVE BEEN UP TO** 📈
+## **CONTRIBUTION ACTIVITY** 📈
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Joshua-Sarkar&bg_color=11101B&color=E9D5FF&line=22D3EE&point=FBBF24&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
+  <a href="https://github.com/Joshua-Sarkar?tab=overview">
+    <img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/contributions.gif" width="100%" alt="Joshua Sarkar's GitHub contribution calendar, generated from GitHub contribution data and refreshed daily" />
+  </a>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
-</p>
+<p align="center"><sub>Calendar data is generated from GitHub's contribution history and refreshed daily by GitHub Actions.</sub></p>
 
 <p align="center"><sub>Thanks for stopping by. Have a look around, open an issue, or say hello.</sub></p>
 <p align="center">
