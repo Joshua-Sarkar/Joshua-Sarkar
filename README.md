@@ -57,6 +57,8 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/TENSORFLOW_LITE-FF8F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/FASTAPI-059669?style=flat-square"/> <img src="https://img.shields.io/badge/REACT-0891B2?style=flat-square&logo=react&logoColor=white"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/Smart-Agriculture-Plantdoc#readme">Explore inference, Grad-CAM & setup →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/pharmalock/hero.gif" width="100%" alt="PharmaLock animated project banner"/></p>
       <h3>💊 <a href="https://github.com/Joshua-Sarkar/PharmaLock-Pharmacy-Drug-Inventory-Engine">PharmaLock</a></h3>
@@ -64,8 +66,6 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/PYTHON-2563EB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FLASK-475569?style=flat-square&logo=flask&logoColor=white"/> <img src="https://img.shields.io/badge/OS_%2B_DBMS-7C3AED?style=flat-square"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/PharmaLock-Pharmacy-Drug-Inventory-Engine#readme">Explore transactions, locks & recovery →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/wacrm-fusion/hero.gif" width="100%" alt="wacrm-fusion animated project banner"/></p>
       <h3>💬 <a href="https://github.com/Joshua-Sarkar/wacrm-fusion">wacrm-fusion — WhatsApp CRM</a></h3>
