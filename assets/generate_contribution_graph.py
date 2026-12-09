@@ -59,7 +59,7 @@ class CalendarParser(HTMLParser):
         self.text_parts: list[str] = []
 
     def handle_starttag(self, tag, attrs):
-        if tag.lower() != "rect":
+        if tag.lower() not in {"rect", "td"}:
             return
         values = dict(attrs)
         raw_date = values.get("data-date")
@@ -102,6 +102,10 @@ def fetch_calendar(username: str):
             "GitHub's contribution fragment returned no calendar days. "
             "The source markup may have changed; no placeholder graph was generated."
         )
+    if len(parser.days) < 300:
+        raise RuntimeError(
+            f"Expected roughly one year of GitHub calendar data; received {len(parser.days)} days."
+        )
     total = None
     visible_text = html.unescape(" ".join(parser.text_parts))
     match = re.search(r"([\d,]+)\s+contributions?\s+in the last year", visible_text, re.I)
@@ -117,7 +121,7 @@ def render(days: dict[dt.date, int], total: str | None, frame: int, output_path:
 
     # GitHub lays out weeks Sunday-first.
     start_sunday = first - dt.timedelta(days=(first.weekday() + 1) % 7)
-    end_saturday = last + dt.timedelta(days=(5 - last.weekday()) % 7 + 1)
+    end_saturday = last + dt.timedelta(days=(5 - last.weekday()) % 7)
     all_dates = []
     cursor = start_sunday
     while cursor <= end_saturday:
