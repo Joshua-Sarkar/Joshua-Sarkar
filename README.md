@@ -50,8 +50,6 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/LARAVEL_12-DC6B37?style=flat-square&logo=laravel&logoColor=white"/> <img src="https://img.shields.io/badge/MYSQL-2563EB?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/PRODUCTION-15803D?style=flat-square"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/Attendance-Management-System#readme">Explore the workforce & payroll engine →</a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/plantdoc/hero.gif" width="100%" alt="PlantDoc animated project banner"/></p>
       <h3>🌱 <a href="https://github.com/Joshua-Sarkar/Smart-Agriculture-Plantdoc">PlantDoc — Smart Agriculture</a></h3>
