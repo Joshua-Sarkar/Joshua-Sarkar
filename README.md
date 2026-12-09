@@ -41,6 +41,8 @@ A selection of systems, experiments and client deployments. Each card links to t
       <p><img src="https://img.shields.io/badge/DJANGO-0C4A6E?style=flat-square&logo=django&logoColor=white"/> <img src="https://img.shields.io/badge/OPENCV-7C3AED?style=flat-square"/> <img src="https://img.shields.io/badge/YOLO-DC2626?style=flat-square"/></p>
       <p><a href="https://github.com/Joshua-Sarkar/Sentinel-Cam-Enterprise#readme">Explore the build, pipeline & setup →</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <p align="center"><img src="https://raw.githubusercontent.com/Joshua-Sarkar/Joshua-Sarkar/media/repositories/ams-v1/hero.gif" width="100%" alt="AMS-V1 animated project banner"/></p>
       <h3>📋 <a href="https://github.com/Joshua-Sarkar/Attendance-Management-System">AMS-V1 — Workforce Ledger</a> <sup>PRIVATE</sup></h3>
